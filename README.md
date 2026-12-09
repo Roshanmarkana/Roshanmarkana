@@ -29,3 +29,7 @@ LLM-powered natural-language-to-SQL assistant that lets business users ask quest
 **Tools** &nbsp;&nbsp; ![Git](https://img.shields.io/badge/Git-21262D?style=flat&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-21262D?style=flat&logo=github&logoColor=white)
 
 **Also Familiar With** &nbsp;&nbsp; ![PyTorch](https://img.shields.io/badge/PyTorch-21262D?style=flat&logo=pytorch&logoColor=EE4C2C) ![Docker](https://img.shields.io/badge/Docker-21262D?style=flat&logo=docker&logoColor=2496ED) ![RAG](https://img.shields.io/badge/RAG-21262D?style=flat) ![Matplotlib](https://img.shields.io/badge/Matplotlib-21262D?style=flat)
+
+## 📫 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-21262D?style=flat&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/roshan-markana/) [![Email](https://img.shields.io/badge/Email-21262D?style=flat&logo=gmail&logoColor=EA4335)](mailto:roshanmarkana24@gmail.com)
